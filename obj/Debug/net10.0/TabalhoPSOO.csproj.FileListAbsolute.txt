@@ -1,0 +1,14 @@
+C:\Users\Rian\source\repos\TabalhoPSOO\TabalhoPSOO\bin\Debug\net10.0\TabalhoPSOO.exe
+C:\Users\Rian\source\repos\TabalhoPSOO\TabalhoPSOO\bin\Debug\net10.0\TabalhoPSOO.deps.json
+C:\Users\Rian\source\repos\TabalhoPSOO\TabalhoPSOO\bin\Debug\net10.0\TabalhoPSOO.runtimeconfig.json
+C:\Users\Rian\source\repos\TabalhoPSOO\TabalhoPSOO\bin\Debug\net10.0\TabalhoPSOO.dll
+C:\Users\Rian\source\repos\TabalhoPSOO\TabalhoPSOO\bin\Debug\net10.0\TabalhoPSOO.pdb
+C:\Users\Rian\source\repos\TabalhoPSOO\TabalhoPSOO\obj\Debug\net10.0\TabalhoPSOO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rian\source\repos\TabalhoPSOO\TabalhoPSOO\obj\Debug\net10.0\TabalhoPSOO.AssemblyInfoInputs.cache
+C:\Users\Rian\source\repos\TabalhoPSOO\TabalhoPSOO\obj\Debug\net10.0\TabalhoPSOO.AssemblyInfo.cs
+C:\Users\Rian\source\repos\TabalhoPSOO\TabalhoPSOO\obj\Debug\net10.0\TabalhoPSOO.csproj.CoreCompileInputs.cache
+C:\Users\Rian\source\repos\TabalhoPSOO\TabalhoPSOO\obj\Debug\net10.0\TabalhoPSOO.dll
+C:\Users\Rian\source\repos\TabalhoPSOO\TabalhoPSOO\obj\Debug\net10.0\refint\TabalhoPSOO.dll
+C:\Users\Rian\source\repos\TabalhoPSOO\TabalhoPSOO\obj\Debug\net10.0\TabalhoPSOO.pdb
+C:\Users\Rian\source\repos\TabalhoPSOO\TabalhoPSOO\obj\Debug\net10.0\TabalhoPSOO.genruntimeconfig.cache
+C:\Users\Rian\source\repos\TabalhoPSOO\TabalhoPSOO\obj\Debug\net10.0\ref\TabalhoPSOO.dll
